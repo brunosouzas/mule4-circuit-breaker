@@ -20,6 +20,11 @@ src/test/java/         JUnit 5 unit tests — state machine, classification, sto
 src/test/munit/        MUnit DSL suite (not run by `mvn verify` in this environment — see pom.xml)
 ```
 
+## Documentation
+
+- [Architecture](docs/architecture.md): requirements, parameters, states, main flow and module map.
+- [Decision records](docs/adr/): [ADR 0001](docs/adr/0001-sliding-window-scope-and-object-store-state.md).
+
 ## Use
 
 ```xml
