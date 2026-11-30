@@ -37,9 +37,10 @@ These are source declarations, not evidence of installed runtimes. Maven propert
 
 ## Layout and operation sources
 
-Top-level source/documentation directories: `src`.
+Top-level source/documentation directories: `docs`, `src`.
 
 - [README.md](README.md).
+- [docs/architecture.md](docs/architecture.md) and [docs/adr/](docs/adr/): keep them in step with a change of behaviour.
 - [pom.xml](pom.xml).
 - [.github/workflows/delivery.yml](.github/workflows/delivery.yml).
 
